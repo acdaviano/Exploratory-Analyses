@@ -129,7 +129,7 @@ run;
 * create summary variable;
 data nhanes.sumsyndemic;
 set nhanes.sum10;
-syndemicscore=sum(sumdepressed + sumalcreg + sumsmoke + sumdrug + sumsexfirst  + sumoral + sumanal + sumolderpart + sumpartners + sumcondom);
+syndemicscore=sum(sumdepressed, sumalcreg, sumsmoke, sumdrug, sumsexfirst, sumoral, sumanal, sumolderpart, sumpartners, sumcondom);
 run;
 
 proc gplot data=nhanes.sumsyndemic;
